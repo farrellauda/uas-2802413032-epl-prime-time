@@ -25,7 +25,7 @@ EMTEK Group memegang hak siar Premier League di Indonesia (2025/26-2027/28). Sem
 
 ## Dashboard
 
-File HTML: [`dashboard/dashboard.html`](dashboard/dashboard.html), dibuat dengan Python (Plotly) di Step 5 notebook. Unduh lalu buka di browser, tanpa login dan tanpa internet. Screenshot ada di `dashboard/screenshots/`.
+Link publik: https://farrellauda.github.io/uas-2802413032-epl-prime-time/dashboard/dashboard.html (GitHub Pages, tanpa login). File HTML: [`dashboard/dashboard.html`](dashboard/dashboard.html), dibuat dengan Python (Plotly) di Step 5 notebook, juga bisa diunduh lalu dibuka di browser tanpa internet. Screenshot ada di `dashboard/screenshots/`.
 
 ## Cara menjalankan notebook
 
