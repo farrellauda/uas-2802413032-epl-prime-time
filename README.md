@@ -1,4 +1,4 @@
-# Memilih Laga Liga Inggris untuk Jam Tayang Utama
+# Memilih Laga Pilihan Liga Inggris untuk TV Gratis (SCTV)
 
 **Nama:** Farrel Lauda Ferdinand
 **NIM:** 2802413032
@@ -7,7 +7,7 @@
 
 ## Ringkasan kasus
 
-Stasiun TV pemegang hak siar Liga Inggris di Indonesia hanya bisa menayangkan 2 dari sekitar 10 laga setiap pekan di jam utama. Laga yang berat sebelah membuat penonton pindah channel. Proyek ini memakai 3.800 hasil pertandingan Premier League (2016/17-2025/26) untuk menghitung performa setiap tim di 19 laga terakhir, membangun model yang menebak peluang kandang menang, seri, dan tamu menang, lalu memilih 2 laga paling seimbang setiap pekan. Di 2 musim terakhir, laga pilihan model berat sebelah (selisih 3 gol atau lebih) 11,3% dari waktu, dibanding 15,8% kalau memilih acak.
+EMTEK Group memegang hak siar Premier League di Indonesia (2025/26-2027/28). Semua laga tayang berbayar di Vidio, tetapi hanya sekitar 2 dari 10 laga setiap pekan yang menjadi "laga pilihan" di TV gratis (SCTV) pada jam utama. Penonton TV gratis jauh lebih banyak, dan laga yang berat sebelah membuat mereka pindah channel. Proyek ini memakai 3.800 hasil pertandingan Premier League (2016/17-2025/26) untuk menghitung performa setiap tim di 19 laga terakhir, membangun model yang menebak peluang kandang menang, seri, dan tamu menang, lalu memilih 2 laga paling seimbang setiap pekan. Di 2 musim terakhir, laga pilihan model berat sebelah (selisih 3 gol atau lebih) 11,3% dari waktu, dibanding 15,8% kalau memilih acak.
 
 ## Dataset
 
@@ -21,7 +21,7 @@ Stasiun TV pemegang hak siar Liga Inggris di Indonesia hanya bisa menayangkan 2 
 
 1. **Deskriptif:** Seberapa sering tim kandang menang, dan tim mana yang paling dominan dalam 10 musim terakhir?
 2. **Prediktif:** Berapa peluang kandang menang, seri, atau tamu menang, berdasarkan performa 19 laga terakhir kedua tim?
-3. **Preskriptif:** Laga mana yang sebaiknya dipilih untuk jam utama setiap pekan, supaya laga yang ditayangkan lebih jarang berat sebelah?
+3. **Preskriptif:** Laga mana yang sebaiknya dipilih sebagai laga pilihan SCTV setiap pekan, supaya laga yang ditayangkan lebih jarang berat sebelah?
 
 ## Dashboard
 
